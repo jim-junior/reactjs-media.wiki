@@ -1,4 +1,4 @@
-#Welcome to the reactjs-media wiki!
+# Welcome to the reactjs-media wiki!
 ## Reactjs Media
 
 The reactjs media is a react package with awesome HTMLMediaElements that are recreated into react components with a good looking UI and fast UX.
